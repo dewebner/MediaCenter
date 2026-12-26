@@ -1,2 +1,38 @@
 # MediaCenter
-Connect your ftp and enjoy
+
+Médiacenter pour Windows 10/11 (64 bits) : connectez votre serveur FTP ou FTPS et lisez vos médias en streaming, sans les télécharger en entier.
+
+## Fonctions
+- Plusieurs serveurs, connexion automatique, mots de passe chiffrés par Windows
+- Vignettes, recherche, tri, favoris, titres lisibles (fichiers jamais renommés)
+- Vidéos, musiques et images ; pistes audio et sous-titres
+- Reprise de lecture, historique, liste de lecture, « Média suivant »
+- Plein écran, mode cinéma, interface Big Picture, thèmes animés
+
+## Installation
+1. Ouvrez la page [Releases](https://github.com/dewebner/MediaCenter/releases/latest).
+2. Téléchargez `MediaCenter.exe` et placez-le dans un dossier à vous (pas `Program Files`).
+3. Lancez-le. Le premier démarrage est plus long.
+
+Le programme n'est pas signé : si Windows SmartScreen apparaît, vérifiez que le fichier vient bien de cette page, puis « Informations complémentaires » > « Exécuter quand même ».
+
+## Mise à jour
+Sur l'accueil, en bas à droite : « Rechercher une mise à jour », puis « Installer ». Vos réglages sont conservés.
+
+## Vidéo d'introduction
+Désactivée par défaut. Dans « Paramètres », choisissez une vidéo proposée ou ajoutez la vôtre (`.mp4`).
+
+## Commandes
+| Action | Commande |
+|---|---|
+| Pause | Clic sur la vidéo ou Espace |
+| Plein écran | Double-clic ou F |
+| Volume | Molette ou flèches haut/bas |
+| Reculer / avancer | Flèches gauche/droite |
+| Suivant / précédent | N / B |
+
+## Données et confidentialité
+Tout est enregistré dans le dossier `donnees`, à côté du `.exe`. Ne le partagez pas : il contient vos serveurs et votre historique. Le FTP simple n'est pas chiffré : préférez FTPS.
+
+## Crédits
+[VLC / LibVLC](https://www.videolan.org/), [LibVLCSharp](https://github.com/videolan/libvlcsharp), [FluentFTP](https://github.com/robinrodricks/FluentFTP), chacun sous sa propre licence.
