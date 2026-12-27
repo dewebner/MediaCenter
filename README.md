@@ -1,4 +1,4 @@
-# MediaCenter
+# MediaFTP (old name MediaCenter)
 
 Médiacenter pour Windows 10/11 (64 bits) : connectez votre serveur FTP ou FTPS et lisez vos médias en streaming, sans les télécharger en entier.
 
