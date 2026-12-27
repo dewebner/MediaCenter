@@ -11,13 +11,14 @@ Médiacenter pour Windows 10/11 (64 bits) : connectez votre serveur FTP ou FTPS 
 
 ## Installation
 1. Ouvrez la page [Releases](https://github.com/dewebner/MediaCenter/releases/latest).
-2. Téléchargez `MediaCenter.exe` et placez-le dans un dossier à vous (pas `Program Files`).
+2. Téléchargez `MediaFTP.exe` et placez-le dans un dossier à vous (pas `Program Files`).
 3. Lancez-le. Le premier démarrage est plus long.
 
 Le programme n'est pas signé : si Windows SmartScreen apparaît, vérifiez que le fichier vient bien de cette page, puis « Informations complémentaires » > « Exécuter quand même ».
+Cependant la certification arrivent prochainement sur le windows store
 
 ## Mise à jour
-Sur l'accueil, en bas à droite : « Rechercher une mise à jour », puis « Installer ». Vos réglages sont conservés.
+Sur l'accueil, en bas à droite : « Rechercher une mise à jour », ou  « Installer » dès qu'il apparait. Vos réglages sont conservés.
 
 ## Vidéo d'introduction
 Désactivée par défaut. Dans « Paramètres », choisissez une vidéo proposée ou ajoutez la vôtre (`.mp4`).
