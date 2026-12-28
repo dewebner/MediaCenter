@@ -21,7 +21,7 @@ Médiacenter pour Windows 10/11 (64 bits) : connectez votre serveur FTP ou FTPS 
 
 Le programme n'est pas signé : si Windows SmartScreen apparaît, vérifiez que le fichier vient bien de cette page, puis « Informations complémentaires » > « Exécuter quand même ».
 
-✅ **Depuis, MediaFTP est disponible sur le [Microsoft Store](https://apps.microsoft.com)** : installation et mises à jour automatiques prises en charge par le Store.
+🛍️ **Microsoft Store : arrivée prochaine.** La certification est en cours côté Microsoft — cette page sera mise à jour avec le lien du Store dès la publication.
 
 ## Mise à jour
 Sur l'accueil, en bas à droite : « Rechercher une mise à jour », ou « Installer » dès qu'il apparaît. Vos réglages sont conservés.
